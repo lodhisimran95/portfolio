@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <link rel="stylesheet" href="./style.css">
+
+        <!-- =====BOX ICONS===== -->
+        <link href='https://cdn.jsdelivr.net/npm/boxicons@2.0.5/css/boxicons.min.css' rel='stylesheet'>
+        <!-- =====Devicon ICONS===== -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
+
+        <title>Portfolio website complete</title>
+    </head>
+    <body>
+        <!--===== HEADER =====-->
+        <header class="l-header">
+            <nav class="nav bd-grid">
+                <div>
+                    <a href="#" class="nav__logo">Simran Lodhi</a>
+                </div>
+
+                <div class="nav__menu" id="nav-menu">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href="#home" class="nav__link active-link">Home</a></li>
+                        <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
+                        <li class="nav__item"><a href="#skills" class="nav__link">Skills</a></li>
+                        <li class="nav__item"><a href="#work" class="nav__link">Work</a></li>
+                        <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="nav__toggle" id="nav-toggle">
+                    <i class='bx bx-menu'></i>
+                </div>
+            </nav>
+        </header>
+
+        <main class="l-main">
+            <!--===== HOME =====-->
+            <section class="home bd-grid" id="home">
+                <div class="home__data">
+                    <h1 class="home__title">Hi,<br>I'am <span class="home__title-color">Simran</span><br>Frontend Web Devloper</h1>
+
+                    <a href="https://wa.me/6264047454" class="button">Contact</a>
+                </div>
+
+                <div class="home__social">
+                    <a href="https://www.linkedin.com/in/simranlodhi/" class="home__social-icon"><i class='bx bxl-linkedin'></i></a>
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=lodhisimran95@gmail.com" 
+                    target="_blank" class="home__social-icon" class="home__social-icon"><i class='bx bxl-google' ></i></a>
+                    <!-- <a href="" class="home__social-icon"><i class='bx bxl-github' ></i></a> -->
+                </div>
+
+                <div class="home__img">
+                    <svg class="home__blob" viewBox="0 0 479 467" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                        <mask id="mask0" mask-type="alpha">
+                            <path d="M9.19024 145.964C34.0253 76.5814 114.865 54.7299 184.111 29.4823C245.804 6.98884 311.86 -14.9503 370.735 14.143C431.207 44.026 467.948 107.508 477.191 174.311C485.897 237.229 454.931 294.377 416.506 344.954C373.74 401.245 326.068 462.801 255.442 466.189C179.416 469.835 111.552 422.137 65.1576 361.805C17.4835 299.81 -17.1617 219.583 9.19024 145.964Z"/>
+                        </mask>
+                        <g mask="url(#mask0)">
+                            <path d="M9.19024 145.964C34.0253 76.5814 114.865 54.7299 184.111 29.4823C245.804 6.98884 311.86 -14.9503 370.735 14.143C431.207 44.026 467.948 107.508 477.191 174.311C485.897 237.229 454.931 294.377 416.506 344.954C373.74 401.245 326.068 462.801 255.442 466.189C179.416 469.835 111.552 422.137 65.1576 361.805C17.4835 299.81 -17.1617 219.583 9.19024 145.964Z"/>
+                            <image class="home__blob-img" x="50" y="60" href="./image/photo2.png"/>
+                        </g>
+                    </svg>
+                </div>
+            </section>
+
+            <!--===== ABOUT =====-->
+            <section class="about section " id="about">
+                <h2 class="section-title">About</h2>
+
+                <div class="about__container bd-grid">
+                    <div class="about__img">
+                        <img src="./image/about.png" alt="">
+                    </div>
+                    
+                    <div>
+                        <h2 class="about__subtitle">I'am Simran</h2>
+                        <p class="about__text">Frontend Developer with over 3+ years of experience in creating performant web applications. Engineered SPAs for 15+ country-specific websites, achieving 98% visual accuracy. Improved code reusability by 40% and reduced page load times by 42%. Led a team of 3 in delivering a real-time recipe search app. Completed an 8-week training with 82% in final assessment. Proficient in React.js, Node.js, and Agile methodologies, with certifications in React and JavaScript development.</p>           
+                    </div>                                   
+                </div>
+            </section>
+
+            <!--===== SKILLS =====-->
+            <section class="skills section" id="skills">
+                <h2 class="section-title">Skills</h2>
+
+                <div class="skills__container">          
+                    <div>
+                        <h2 class="skills__subtitle">Profesional Skills</h2>
+                        <p class="skills__text">Frontend Developer with 3+ years of experience in React.js, JavaScript (ES6+), and TypeScript, building scalable, responsive, and accessible web applications. Proficient in Redux, Context API, and RESTful API integration, with a strong focus on performance optimization using code-splitting, lazy loading, and memoization. Experienced in Agile development, CI/CD pipelines, debugging, and testing, ensuring high-quality and maintainable solutions for enterprise-grade projects.</p>
+                        <div class="skills__data bd-grid">
+                            <div class="skills__names">
+                                <i class='bx bxl-html5 skills__icon'></i>
+                                <span class="skills__name">HTML5</span> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+                                <i class='bx bxl-css3 skills__icon'></i>
+                                <span class="skills__name">CSS3</span> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+                                <i class='bx bxl-javascript skills__icon' ></i>
+                                <span class="skills__name">JAVASCRIPT</span>
+
+                            </div>
+                            <div class="skills__bar skills__html">
+
+                            </div>
+                            <div>
+                                <span class="skills__percentage">95%</span>
+                            </div>
+                        </div>
+                        <div class="skills__data bd-grid">
+                            <div class="skills__names">
+                                <i class='bx bxl-bootstrap skills__icon'></i>
+                                <span class="skills__name">Bootstrap</span> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+                                <i class='devicon-materialui-plain skills__icon'></i>
+                                <span class="skills__name">Material UI</span> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; 
+                                <i class='devicon-tailwindcss-plain skills__icon'></i>
+                                <span class="skills__name">Tailwind CSS</span>
+
+                            </div>
+                            <div class="skills__bar skills__css">
+                                
+                            </div>
+                            <div>
+                                <span class="skills__percentage">90%</span>
+                            </div>
+                        </div>
+                        <div class="skills__data bd-grid">
+                            <div class="skills__names">
+                                <i class='bx bxl-react skills__icon' ></i>
+                                <span class="skills__name">REACT</span> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+                                <i class='devicon-jest-plain skills__icon' ></i>
+                                <span class="skills__name">JEST</span>
+                                 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp;
+                                <i class='devicon-redux-plain skills__icon' ></i>
+                                <span class="skills__name">REDUX</span>
+
+                            </div>
+                            <div class="skills__bar skills__html">
+                                
+                            </div>
+                            <div>
+                                <span class="skills__percentage">95%</span>
+                            </div>
+                        </div>
+                        <div class="skills__data bd-grid">
+                            <div class="skills__names">
+                                <i class='devicon-nodejs-plain skills__icon'></i>
+                                <span class="skills__name">Node.js</span>
+                                &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp;
+                                <i class='bx bx-transfer-alt skills__icon'></i>
+                                <span class="skills__name">RESTful API</span>
+                                &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp;
+                                <i class='devicon-git-plain skills__icon'></i>
+                                <span class="skills__name">GIT version control</span>
+
+
+                            </div>
+                            <div class="skills__bar skills__ux">
+                                
+                            </div>
+                            <div>
+                                <span class="skills__percentage">90%</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    
+                </div>
+            </section>
+
+            <!--===== WORK =====-->
+            <section class="work section" id="work">
+                <h2 class="section-title">Work</h2>
+
+                <div class="work__container ">
+                    <h3><b>Experience – Infosys Limited (July 2022 – Present)</b></h3>
+                    <p>
+                        As a Senior System Engineer at Infosys, I have been leading frontend development for the <b>Mercedes-Benz Global Web Project</b>, engineering enterprise-grade <b>Single Page Applications (SPAs)</b> with <b>React.js, JavaScript, HTML5, and Tailwind CSS</b> for 15+ country-specific websites. My work includes building <b>reusable component libraries</b> with React <b>Hooks</b> and <b>Context API/Redux</b>, integrating <b>RESTful APIs</b> with <b>Axios</b> and <b>React Query</b>, and <b>optimizing performance</b> through code splitting, lazy loading, and memoization—achieving up to 42% faster load times (Lighthouse audits). I ensure accessibility with WCAG 2.1 compliance, maintain clean code through <b>Git</b>, <b>Jenkins</b>, and <b>CI/CD pipelines</b>, and resolve production issues efficiently using <b>Datadog</b>, <b>Splunk</b>, and <b>ServiceNow</b>. Additionally, I designed and delivered a <b>real-time Recipe Check application</b>, leading a <b>3-member team</b> to build a responsive UI with Flexbox, CSS Grid, and <b>cross-browser compatibility</b>, further strengthening my expertise in delivering scalable, high-quality frontend solutions.
+                    </p>
+                </div>
+            </section>
+
+            <!--===== CONTACT =====-->
+            <section class="contact section" id="contact">
+                <h2 class="section-title">Contact</h2>
+
+                <div class="contact__container bd-grid">
+                    <form id="contact-form" action="https://formspree.io/f/movnango" method="POST" class="contact__form">
+                    <input type="text" name="name" placeholder="Name" class="contact__input" required>
+                    <input type="email" name="email" placeholder="Email" class="contact__input" required>
+                    <textarea name="message" placeholder="Your Message" class="contact__input" rows="10" required></textarea>
+                    <button type="submit" class="contact__button button">Submit</button>
+                    <!-- Feedback messages -->
+                    <p id="form-status" class="form__status"></p>
+                    </form>
+                </div>
+            </section>
+        </main>
+
+        <!--===== FOOTER =====-->
+        <footer class="footer">
+            <p class="footer__title">Simran Lodhi</p>
+            <div class="footer__social">
+                <a href="https://wa.me/6264047454" class="footer__icon"><i class='bx bxl-whatsapp' ></i></a>
+                <a href="https://www.instagram.com/lostinlands07?igsh=c2NoYTVqcWg2NDM2" class="footer__icon"><i class='bx bxl-instagram' ></i></a>
+                
+            </div>
+            <p class="footer__copy">&#169; belongsTo: Simran. All rights reserved</p>
+        </footer>
+
+
+        <!--===== SCROLL REVEAL =====-->
+        <script src="https://unpkg.com/scrollreveal"></script>
+
+        <!--===== MAIN JS =====-->
+        <script src="./main.js"></script>
+    </body>
+</html>
